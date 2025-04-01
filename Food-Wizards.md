@@ -1,12 +1,12 @@
-<a href="https://github.com/techmadentertainment/MAD-Wiki/wiki/Home-Page"><img src="https://img.shields.io/badge/Home Page-grey?style=for-the-badge"></a>
+<a href="https://github.com/techmadentertainment/MAD-Wiki/wiki/Home-Page"><img src="https://img.shields.io/badge/Home Page-lightgreen?style=for-the-badge"></a>
 
 <h1 align="center">Food Wizards</h1>
 
 <p align="center">
   <a href="#fw-layout-ops"><img src="https://img.shields.io/badge/FW Layout Ops-blue?style=for-the-badge"></a>
   <a href="#fw-vfx-ops"><img src="https://img.shields.io/badge/FW Vfx Ops-blue?style=for-the-badge"></a>
-  <a href="#fw-render-ops"><img src="https://img.shields.io/badge/FW Render Ops-darkblue?style=for-the-badge"></a>
-  <a href="#fw-workflow-ops"><img src="https://img.shields.io/badge/FW Workflow Ops-blue?style=for-the-badge"></a>
+  <a href="#fw-render-ops"><img src="https://img.shields.io/badge/FW Render Ops-grey?style=for-the-badge"></a>
+  <a href="#fw-workflow-ops"><img src="https://img.shields.io/badge/FW Workflow Ops-grey?style=for-the-badge"></a>
 </p>
 
 ---
