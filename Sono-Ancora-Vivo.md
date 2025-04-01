@@ -14,7 +14,7 @@
 
 
 
-## 🖥️ Pannello UI
+#### 🖥️ Pannello UI
 L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > SAV Layout Ops**, con tre categorie principali:
 
 - **Shot Management** → Strumenti per la gestione di shot e camere.
@@ -23,37 +23,28 @@ L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > SAV Layout Ops*
 
 ---
 
-## 🔹 Funzionalità Principali
 
-### 🎥 SHOT MANAGEMENT
+#### 🔹 Funzionalità Principali
+
+##### 🎥 SHOT MANAGEMENT
 - **Sort Shots**: Rinomina automaticamente i marker e le camere per mantenere ordine nella timeline.
 - **Delete Unused Cameras**: Rimuove camere inutilizzate per pulire la scena.
 - **Export Shot List (CSV)**: Esporta un file CSV con dettagli degli shot per una gestione efficiente del workflow.
 
-### 🎬 SCENE TOOLS
+
+##### 🎬 SCENE TOOLS
 - **Separate Scenes by Shot**: Divide la scena principale in scene separate per ogni shot.
 - **Cleanup Animation Scenes**: Rimuove le scene di animazione non necessarie.
 - **Setup Scene Collections**: Organizza le collezioni di oggetti nelle scene per una gestione più chiara.
 
-### 🛠️ UTILITY TOOLS
+
+##### 🛠️ UTILITY TOOLS
 - **Auto Root Renamer**: Rinomina automaticamente i root degli oggetti.
 - **Remove Markers**: Cancella tutti i marker non necessari dalla scena.
 - **Render Setup**: Imposta la scena con le giuste collezioni per il rendering.
 
 ---
 
-## 🔧 Installazione & Registrazione
-L'addon utilizza la funzione `register()` per registrare tutti gli operatori e le proprietà. La funzione `unregister()` rimuove tutto quando l'addon viene disattivato.
-
----
-
-## 📜 Licenza
-SAV Layout Ops è distribuito sotto licenza **MIT**. Sentiti libero di modificarlo e migliorarlo!
-
----
-
-## 📬 Contatti & Supporto
-Se hai bisogno di aiuto o vuoi contribuire allo sviluppo dell'addon, apri una issue su GitHub o contattaci tramite Discord!
 
 🚀 *Buon lavoro con SAV Layout Ops!*
 
