@@ -5,7 +5,7 @@
 <p align="center">
   <a href="#fw-layout-ops"><img src="https://img.shields.io/badge/FW Layout Ops-blue?style=for-the-badge"></a>
   <a href="#fw-vfx-ops"><img src="https://img.shields.io/badge/FW Vfx Ops-blue?style=for-the-badge"></a>
-  <a href="#fw-render-ops"><img src="https://img.shields.io/badge/FW Render Ops-lightblue?style=for-the-badge"></a>
+  <a href="#fw-render-ops"><img src="https://img.shields.io/badge/FW Render Ops-darkblue?style=for-the-badge"></a>
   <a href="#fw-workflow-ops"><img src="https://img.shields.io/badge/FW Workflow Ops-blue?style=for-the-badge"></a>
 </p>
 
