@@ -4,9 +4,9 @@
 
 <p align="center">
   <a href="#fw-layout-ops"><img src="https://img.shields.io/badge/FW Layout Ops-blue?style=for-the-badge"></a>
+  <a href="#fw-vfx-ops"><img src="https://img.shields.io/badge/FW Vfx Ops-blue?style=for-the-badge"></a>
   <a href="#fw-render-ops"><img src="https://img.shields.io/badge/FW Render Ops-blue?style=for-the-badge"></a>
   <a href="#fw-workflow-ops"><img src="https://img.shields.io/badge/FW Workflow Ops-blue?style=for-the-badge"></a>
-  <a href="#fw-vfx-ops"><img src="https://img.shields.io/badge/FW Vfx Ops-blue?style=for-the-badge"></a>
 </p>
 
 ---
@@ -49,22 +49,6 @@ L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > Food Wizards**,
 
 ---
 
-## 🚀 FW Render Ops <a name="fw-render-ops"></a>
-<p>Questo addon serve al reparto render per info specifiche chiedere a SPLIGI</p>
-
-#### 🖥️ Pannello UI
-L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > Food Wizards**.
-
----
-
-## 🚀 FW Workflow Ops<a name="fw-workflow-ops"></a>
-<p>Questo addon serve al reparto render per info specifiche chiedere a SPLIGI</p>
-
-#### 🖥️ Pannello UI
-L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > Food Wizards**.
-
----
-
 ## 🚀 FW Vfx Ops<a name="fw-vfx-ops"></a>
 <p>Questo addon fornisce operatori e utility per ottimizzare i flussi di lavoro VFX e Grease Pencil.</p>
 
@@ -88,3 +72,19 @@ L'addon aggiunge inoltre 4 funzioni implementate in Blender:
 ##### 🎥 VFX OPERATORS
 - **Set up VFX Scene**: Crea una collection VFX rinominata con il nome della scena e crea una GP base.
 - **VFX Importer**: Importa velocemente dei VFX da una library interna.
+
+---
+
+## 🚀 FW Render Ops <a name="fw-render-ops"></a>
+<p>Questo addon serve al reparto render per info specifiche chiedere a SPLIGI</p>
+
+#### 🖥️ Pannello UI
+L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > Food Wizards**.
+
+---
+
+## 🚀 FW Workflow Ops<a name="fw-workflow-ops"></a>
+<p>Questo addon serve al reparto render per info specifiche chiedere a SPLIGI</p>
+
+#### 🖥️ Pannello UI
+L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > Food Wizards**.
