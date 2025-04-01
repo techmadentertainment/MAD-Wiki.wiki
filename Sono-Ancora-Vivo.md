@@ -17,29 +17,42 @@
 #### 🖥️ Pannello UI
 L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > SAV Layout Ops**, con tre categorie principali:
 
-- **Shot Management** → Strumenti per la gestione di shot e camere.
-- **Scene Tools** → Operazioni di gestione delle scene.
-- **Utility Tools** → Strumenti aggiuntivi per ottimizzare il workflow.
+- **Scene Setup** → Strumenti per la gestione delle scene.
+- **Scene Cleanup** → Strumenti per la pulizia delle scene da camere e markers.
+- **Asset Link** → Strumento per linkare in scena character, set e prop.
+- **Actions** → Strumento per la gestione delle azioni.
+- **Shots Splitter** → Strumento per la divisione delle scene.
 
 ---
 
 
-##### 🎥 SHOT MANAGEMENT
-- **Sort Shots**: Rinomina automaticamente i marker e le camere per mantenere ordine nella timeline.
-- **Delete Unused Cameras**: Rimuove camere inutilizzate per pulire la scena.
-- **Export Shot List (CSV)**: Esporta un file CSV con dettagli degli shot per una gestione efficiente del workflow.
+##### 🎥 SCENE SETUP
+- **Layout**: Crea una nuova scena di layout vuota per l'organizzazione della sequenza basandosi sul nome del file.
+- **Animation**: Crea 3 scene per linkare asset, ovvero: >CHR< >PRP< >SET<.
+- **All Scene Simplify**: Imposta il simplify di tutte le scene a 0 in viewport.
 
 
-##### 🎬 SCENE TOOLS
-- **Separate Scenes by Shot**: Divide la scena principale in scene separate per ogni shot.
-- **Cleanup Animation Scenes**: Rimuove le scene di animazione non necessarie.
-- **Setup Scene Collections**: Organizza le collezioni di oggetti nelle scene per una gestione più chiara.
+##### 🎬 SCENE CLEANUP
+- **Sort Shots Numbering**: Ordina e rinomina i marker e le telecamere sequenzialmente.
+- **Starting Shot**: Determina il primo shot da cui far partire **Sort Shots Numbering**
+- **Orphan Cameras**: Rimuove tutte le camere e i camera rig non utilizzati.
+- **Orphan Markers**: Rimuove tutti i markers non utilizzati.
 
 
-##### 🛠️ UTILITY TOOLS
-- **Auto Root Renamer**: Rinomina automaticamente i root degli oggetti.
-- **Remove Markers**: Cancella tutti i marker non necessari dalla scena.
-- **Render Setup**: Imposta la scena con le giuste collezioni per il rendering.
+##### 🛠️ ASSET LINK
+- **CHR**: Lista dei characters in alberatura.
+- **PRP**: Lista dei props in alberatura.
+- **SET**: Lista dei sets in alberatura.
+
+##### 🛠️ ACTIONS
+- **Assign**: Assegna l'azione all'armatura selezionata, rinominandola.
+
+##### 🛠️ SHOTS SPLITTER
+- **Collect Shot Assets**: Crea collection per ogni shot relativo ai marker in scena Lay.
+- **Create Shots**: Crea copie della scena Lay divisa per shot, utilizzando i marker delle camere e creando per ogni chr un view layer dedicato.
+- **Delete Shots**: Elimina tutte le scene di animazione non necessarie.
+
+
 
 ---
 
