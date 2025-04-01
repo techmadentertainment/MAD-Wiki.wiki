@@ -13,7 +13,7 @@
 ---
 
 #### 🖥️ Pannello UI
-L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > Food Wizards**, con tre categorie principali:
+L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > Food Wizards**, con quattro categorie principali:
 
 - **Shot Sorting** → Strumenti per la gestione delle camere e degli shot.
 - **Scene Actions** → Operazioni sulle scene.
@@ -48,27 +48,4 @@ L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > Food Wizards**,
 
 - **Set Action**: Seleziona tramite pointer l'azione utile.
 - **Assign Action**: Assegna l'azione a un'armatura selezionata.
-
-
-
-
-
----
-
-## 🔧 Registrazione & Deregistrazione
-L'addon utilizza la funzione `register()` per registrare tutti gli operatori, le proprietà e i pannelli. La funzione `unregister()` pulisce tutto quando l'addon viene disattivato.
-
----
-
-## 📜 Licenza
-Questo addon è distribuito sotto licenza **MIT**. Sentiti libero di modificarlo e migliorarlo!
-
----
-
-## 📬 Contatti & Supporto
-Se hai bisogno di aiuto o vuoi contribuire allo sviluppo dell'addon, apri una issue su GitHub o contattaci tramite Discord!
-
----
-
-🚀 *Buon lavoro con FW Layout Ops!*
 
