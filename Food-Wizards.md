@@ -47,10 +47,27 @@ L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > Food Wizards**,
 - **Set Action**: Seleziona tramite pointer l'azione utile.
 - **Assign Action**: Assegna l'azione a un'armatura selezionata.
 
+---
 
 ## 🚀 FW Render Ops <a name="fw-render-ops"></a>
 <p>Questo addon serve al reparto render per info specifiche chiedere a SPLIGI</p>
 
+---
+
 ## 🚀 FW Workflow Ops<a name="fw-workflow-ops"></a>
 <p>Questo addon serve al reparto render per info specifiche chiedere a SPLIGI</p>
 
+---
+
+## 🚀 FW Vfx Ops<a name="fw-vfx-ops"></a>
+<p>Questo addon fornisce operatori e utility per ottimizzare i flussi di lavoro VFX e Grease Pencil.</p>
+
+---
+
+#### 🖥️ Pannello UI
+L'addon aggiunge due pannelli nella sezione **View 3D > Sidebar > Food Wizards**:
+
+- **FW 8Bit Ops** → Strumenti per la gestione delle camere e degli shot.
+- **FW Vfx Ops** → Operazioni sulle scene.
+
+---
