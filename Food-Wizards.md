@@ -7,7 +7,7 @@
   <a href="#fw-vfx-ops"><img src="https://img.shields.io/badge/FW Vfx Ops-blue?style=for-the-badge"></a>
 </p>
 
-## 🚀 FW Layout Ops <a name="foodwizards"></a>
+## 🚀 FW Layout Ops <a name="fw-layout-ops"></a>
 <p>Questo addon fornisce una serie di strumenti per facilitare la gestione delle scene, delle camere e delle azioni nel processo di produzione</p>
 
 ---
@@ -46,4 +46,7 @@ L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > Food Wizards**,
 
 - **Set Action**: Seleziona tramite pointer l'azione utile.
 - **Assign Action**: Assegna l'azione a un'armatura selezionata.
+
+
+## 🚀 FW Render Ops <a name="fw-render-ops"></a>
 
