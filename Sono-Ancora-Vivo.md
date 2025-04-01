@@ -24,8 +24,6 @@ L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > SAV Layout Ops*
 ---
 
 
-#### 🔹 Funzionalità Principali
-
 ##### 🎥 SHOT MANAGEMENT
 - **Sort Shots**: Rinomina automaticamente i marker e le camere per mantenere ordine nella timeline.
 - **Delete Unused Cameras**: Rimuove camere inutilizzate per pulire la scena.
