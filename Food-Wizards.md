@@ -23,19 +23,18 @@
 - **Separate Split**: Crea linked copy della scena Lay divisa per shot, utilizzando i marker delle camera, per **Split Sequence**.
 - **Delete Anm Scenes**: Rimuove tutte le scene di animazione non necessarie.
 
-##### 📊 Esportazione
 
+##### 🛠️ ANM FAST ACTIONS
+- **All Scenes Simplify**: Imposta il simplify di tutte le scene a 0 in viewport.
+-**ANM Col**: Crea 3 scene per linkare asset, ovver: **>CHR<**  **>PRP<**  **>SET<**.
+- Setup Collections: Imposta le collezioni di animazione di base.
+- Root Renamer: Rinomina i root automaticamente.
+- Chr Scene Toggle: Attiva/disattiva la visualizzazione della scena dei personaggi.
+- Remove Markers: Rimuove i marker dalla scena.
+- Create Shot Collections: Crea collezioni per gli shot.
+- Render Setup: Imposta la scena per il rendering.
 
-##### 🛠️ Altri Strumenti
-- Action Assigner (`fw.actionassign`): Assegna un'azione a un'armatura selezionata.
-- All Scenes Simplify (`fw.allsimplify`): Semplifica tutte le scene.
-- Setup Collections (`fw.setupcollections`): Imposta le collezioni di animazione di base.
-- Root Renamer (`fw.rootrenamer`): Rinomina i root automaticamente.
-- Chr Scene Toggle (`fw.chrtoggle`): Attiva/disattiva la visualizzazione della scena dei personaggi.
-- Remove Markers (`fw.removemarkers`): Rimuove i marker dalla scena.
-- Create Shot Collections (`fw.shotcollections`): Crea collezioni per gli shot.
-- Render Setup (`fw.rendersetup`): Imposta la scena per il rendering.
-
+- Action Assigner: Assegna un'azione a un'armatura selezionata.
 ---
 
 ## 🖥️ Pannello UI
