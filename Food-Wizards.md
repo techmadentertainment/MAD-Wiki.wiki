@@ -35,7 +35,7 @@ L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > Food Wizards**,
 
 ##### 🛠️ ANM FAST ACTIONS
 - **All Scenes Simplify**: Imposta il simplify di tutte le scene a 0 in viewport.
--**ANM Col**: Crea 3 scene per linkare asset, ovver: **>CHR<**  **>PRP<**  **>SET<**.
+- **ANM Col**: Crea 3 scene per linkare asset, ovvero: **>CHR<**  **>PRP<**  **>SET<**.
 - **Root Fix**: Rinomina i root in minuscolo di tutti i CTRL_asset.
 - **Toggle CTRL**: Attiva/disattiva la visualizzazione nella scena dei Character CTRL.
 - **Clean Markers**: Rimuove tutti marker non utilizzati.
