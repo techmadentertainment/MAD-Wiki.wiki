@@ -25,18 +25,18 @@ L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > Sono Ancora Viv
 - **Animation**: Crea 3 scene per linkare asset, ovvero: >CHR< >PRP< >SET<.
 - **All Scene Simplify**: Imposta il simplify di tutte le scene a 0 in viewport.
 
-##### 🎬 SCENE CLEANUP
+##### 🧹 SCENE CLEANUP
 - **Sort Shots Numbering**: Ordina e rinomina i marker e le telecamere sequenzialmente.
 - **Starting Shot**: Determina il primo shot da cui far partire **Sort Shots Numbering**
 - **Orphan Cameras**: Rimuove tutte le camere e i camera rig non utilizzati.
 - **Orphan Markers**: Rimuove tutti i markers non utilizzati.
 
-##### 🛠️ ASSET LINK
+##### 📦 ASSET LINK
 - **CHR**: Lista dei characters in alberatura.
 - **PRP**: Lista dei props in alberatura.
 - **SET**: Lista dei sets in alberatura.
 
-##### 🛠️ ACTIONS
+##### 🎬 ACTIONS
 - **Assign**: Assegna l'azione all'armatura selezionata, rinominandola.
 
 ##### 🛠️ SHOTS SPLITTER
@@ -44,7 +44,7 @@ L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > Sono Ancora Viv
 - **Create Shots**: Crea copie della scena Lay divisa per shot, utilizzando i marker delle camere e creando per ogni chr un view layer dedicato.
 - **Delete Shots**: Elimina tutte le scene di animazione non necessarie.
 
-##### 🛠️ LINK TO
+##### 🔗 LINK TO
 Aggiungere un bottone al pannello Outliner per facilitare la gestione degli asset nelle scene.
 
 🚀 *Buon lavoro con SAV Layout Ops!*
