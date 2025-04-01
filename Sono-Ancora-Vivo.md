@@ -52,6 +52,9 @@ L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > Sono Ancora Viv
 - **Create Shots**: Crea copie della scena Lay divisa per shot, utilizzando i marker delle camere e creando per ogni chr un view layer dedicato.
 - **Delete Shots**: Elimina tutte le scene di animazione non necessarie.
 
+##### 🛠️ LINK TO
+Aggiungere un bottone al pannello Outliner per facilitare la gestione degli asset nelle scene.
+
 
 
 ---
