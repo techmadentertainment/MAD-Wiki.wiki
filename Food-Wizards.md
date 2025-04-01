@@ -7,10 +7,10 @@
   <a href="#fw-vfx-ops"><img src="https://img.shields.io/badge/FW Vfx Ops-blue?style=for-the-badge"></a>
 </p>
 
+---
+
 ## 🚀 FW Layout Ops <a name="fw-layout-ops"></a>
 <p>Questo addon fornisce una serie di strumenti per facilitare la gestione delle scene, delle camere e delle azioni nel processo di produzione</p>
-
----
 
 #### 🖥️ Pannello UI
 L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > Food Wizards**, con quattro categorie principali:
@@ -19,8 +19,6 @@ L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > Food Wizards**,
 - **Scene Actions** → Operazioni sulle scene.
 - **ANM Fast Actions** → Strumenti rapidi per l'animazione.
 - **Actions Ops** → Gestione delle azioni su armature.
-
----
 
 ##### 🎥 SHOT SORTING
 - **Starting Shot**: Determina il primo shot da cui far partire **Sort Shots**
@@ -52,17 +50,21 @@ L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > Food Wizards**,
 ## 🚀 FW Render Ops <a name="fw-render-ops"></a>
 <p>Questo addon serve al reparto render per info specifiche chiedere a SPLIGI</p>
 
+#### 🖥️ Pannello UI
+L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > Food Wizards**.
+
 ---
 
 ## 🚀 FW Workflow Ops<a name="fw-workflow-ops"></a>
 <p>Questo addon serve al reparto render per info specifiche chiedere a SPLIGI</p>
 
+#### 🖥️ Pannello UI
+L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > Food Wizards**.
+
 ---
 
 ## 🚀 FW Vfx Ops<a name="fw-vfx-ops"></a>
 <p>Questo addon fornisce operatori e utility per ottimizzare i flussi di lavoro VFX e Grease Pencil.</p>
-
----
 
 #### 🖥️ Pannello UI
 L'addon aggiunge due pannelli nella sezione **View 3D > Sidebar > Food Wizards**:
@@ -76,8 +78,6 @@ L'addon aggiunge inoltre 4 funzioni implementate in Blender:
 - **Show All**: Render visibili tutti i layer in GP.
 - **Hide Others**: Nasconde tutti i layer tranne quello attivo in GP.
 - **Server Checker**: Controlla il file path e mostra se il file è **Not Saved** o legato ad uno specifico server (**Biollante**).
-
----
 
 ##### 🎥 8BIT OPERATORS
 - **File Selection**: Determina il file che ha le info relative al frame count
