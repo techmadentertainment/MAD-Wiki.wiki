@@ -10,7 +10,19 @@
 ## 🚀 FW Layout Ops <a name="foodwizards"></a>
 <p>Questo addon fornisce una serie di strumenti per facilitare la gestione delle scene, delle camere e delle azioni nel processo di produzione</p>
 
-<h4> Funzionalità Principali</h4>
+---
+
+#### 🖥️ Pannello UI
+L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > Food Wizards**, con tre categorie principali:
+
+- **Shot Sorting** → Strumenti per la gestione delle camere e degli shot.
+- **Scene Actions** → Operazioni sulle scene.
+- **ANM Fast Actions** → Strumenti rapidi per l'animazione.
+- **Actions Ops** → Gestione delle azioni su armature.
+
+---
+
+#### Funzionalità Principali
 
 ##### 🎥 SHOT SORTING
 - **Starting Shot**: Determina il primo shot da cui far partire **Sort Shots**
@@ -23,27 +35,23 @@
 - **Separate Split**: Crea linked copy della scena Lay divisa per shot, utilizzando i marker delle camera, per **Split Sequence**.
 - **Delete Anm Scenes**: Rimuove tutte le scene di animazione non necessarie.
 
-
 ##### 🛠️ ANM FAST ACTIONS
 - **All Scenes Simplify**: Imposta il simplify di tutte le scene a 0 in viewport.
 -**ANM Col**: Crea 3 scene per linkare asset, ovver: **>CHR<**  **>PRP<**  **>SET<**.
-- Setup Collections: Imposta le collezioni di animazione di base.
-- Root Renamer: Rinomina i root automaticamente.
-- Chr Scene Toggle: Attiva/disattiva la visualizzazione della scena dei personaggi.
-- Remove Markers: Rimuove i marker dalla scena.
-- Create Shot Collections: Crea collezioni per gli shot.
-- Render Setup: Imposta la scena per il rendering.
+- **Root Fix**: Rinomina i root in minuscolo di tutti i CTRL_asset.
+- **Toggle CTRL**: Attiva/disattiva la visualizzazione nella scena dei Character CTRL.
+- **Clean Markers**: Rimuove tutti marker non utilizzati.
+- **Shot Col**: Crea collection per ogni shot relativo ai marker in scena Lay.
+- **Render Set** Imposta i setting di render per tutte le scene.
 
-- Action Assigner: Assegna un'azione a un'armatura selezionata.
----
+##### 🛠️ ACTIONS OPS
 
-## 🖥️ Pannello UI
-L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > Food Wizards**, con tre categorie principali:
+- **Set Action**: Seleziona tramite pointer l'azione utile.
+- **Assign Action**: Assegna l'azione a un'armatura selezionata.
 
-- **Shot Sorting** → Strumenti per la gestione delle camere e degli shot.
-- **Scene Actions** → Operazioni sulle scene.
-- **ANM Fast Actions** → Strumenti rapidi per l'animazione.
-- **Actions Ops** → Gestione delle azioni su armature.
+
+
+
 
 ---
 
