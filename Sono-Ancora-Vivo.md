@@ -15,7 +15,7 @@
 
 
 #### 🖥️ Pannello UI
-L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > Sono Ancora Vivo > SAV Layout Ops**, con tre categorie principali:
+L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > Sono Ancora Vivo > SAV Layout Ops**, con 5 categorie principali:
 
 - **Scene Setup** → Strumenti per la gestione delle scene.
 - **Scene Cleanup** → Strumenti per la pulizia delle scene da camere e markers.
