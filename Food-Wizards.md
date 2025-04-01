@@ -22,8 +22,6 @@ L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > Food Wizards**,
 
 ---
 
-#### Funzionalità Principali
-
 ##### 🎥 SHOT SORTING
 - **Starting Shot**: Determina il primo shot da cui far partire **Sort Shots**
 - **Sort Shots**: Rinomina i marker e le camere in modo sequenziale.
