@@ -12,20 +12,19 @@
 
 <h4> Funzionalità Principali</h4>
 
-##### 🎥 Shot Sorting
+##### 🎥 SHOT SORTING
 - **Starting Shot**: Determina il primo shot da cui far partire **Sort Shots**
 - **Sort Shots**: Rinomina i marker e le camere in modo sequenziale.
 - **Delete Unused Cameras**: Rimuove tutte le camere e i camera rig non utilizzati.
+- **Export CSV** : Esporta un file CSV con informazioni rilevanti per Kitsu.
 
-##### 🎬 Scene Actions
+##### 🎬 SCENE ACTIONS
 - **Separate Scenes**: Crea linked copy della scena Lay divisa per shot, utilizzando i marker delle camera.
 - **Separate Split**: Crea linked copy della scena Lay divisa per shot, utilizzando i marker delle camera, per **Split Sequence**.
 - **Delete Anm Scenes**: Rimuove tutte le scene di animazione non necessarie.
 
-
-
 ##### 📊 Esportazione
-- Export CSV (`fw.exportcsv_fw`): Esporta un file CSV con informazioni rilevanti per Kitsu.
+
 
 ##### 🛠️ Altri Strumenti
 - Action Assigner (`fw.actionassign`): Assegna un'azione a un'armatura selezionata.
