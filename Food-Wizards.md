@@ -51,3 +51,6 @@ L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > Food Wizards**,
 ## 🚀 FW Render Ops <a name="fw-render-ops"></a>
 <p>Questo addon serve al reparto render per info specifiche chiedere a SPLIGI</p>
 
+## 🚀 FW Workflow Ops<a name="fw-workflow-ops"></a>
+<p>Questo addon serve al reparto render per info specifiche chiedere a SPLIGI</p>
+
