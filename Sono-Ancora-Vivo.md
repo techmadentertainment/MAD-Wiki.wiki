@@ -9,7 +9,7 @@
 ---
 
 ## 🚀 SAV Layout Ops <a name="sav-layout-ops"></a>
-<p>Questo add-on per Blender fornisce strumenti per la gestione delle scene di animazione, facilitando la creazione, organizzazione e pulizia delle scene di layout e animazione.</p>
+<p>Questo add-on per Blender fornisce strumenti per la gestione delle scene di animazione, facilitando la creazione, l'organizzazione e la pulizia delle scene di layout e animazione.</p>
 
 #### 🖥️ Pannello UI
 L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > Sono Ancora Vivo > SAV Layout Ops**, con 5 categorie principali:
