@@ -1,4 +1,4 @@
-<a href="https://github.com/techmadentertainment/MAD-Wiki/wiki/Home-Page"><img src="https://img.shields.io/badge/Home Page-lightgreen?style=for-the-badge"></a>
+<a href="https://github.com/techmadentertainment/MAD-Wiki/wiki/Home-Page"><img src="https://img.shields.io/badge/Home Page-green?style=for-the-badge"></a>
 
 <h1 align="center">Food Wizards</h1>
 
