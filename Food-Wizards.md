@@ -67,7 +67,22 @@ L'addon aggiunge un pannello nella sezione **View 3D > Sidebar > Food Wizards**,
 #### 🖥️ Pannello UI
 L'addon aggiunge due pannelli nella sezione **View 3D > Sidebar > Food Wizards**:
 
-- **FW 8Bit Ops** → Strumenti per la gestione delle camere e degli shot.
-- **FW Vfx Ops** → Operazioni sulle scene.
+- **FW 8Bit Ops** → Strumenti per i file 8Bit.
+- **FW Vfx Ops** → Strumenti per i file Vfx.
+
+L'addon aggiunge inoltre 4 funzioni implementate in Blender:
+
+- **AutoLock Inactive Layers**: Blocca tutti i layer tranne quello attivo in GP.
+- **Show All**: Render visibili tutti i layer in GP.
+- **Hide Others**: Nasconde tutti i layer tranne quello attivo in GP.
+- **Server Checker**: Controlla il file path e mostra se il file è **Not Saved** o legato ad uno specifico server (**Biollante**).
 
 ---
+
+##### 🎥 8BIT OPERATORS
+- **File Selection**: Determina il file che ha le info relative al frame count
+- **Set up Timeline**: Setup timeline basandosi sul file selezionato in **File Selection**.
+
+##### 🎥 VFX OPERATORS
+- **Set up VFX Scene**: Crea una collection VFX rinominata con il nome della scena e crea una GP base.
+- **VFX Importer**: Importa velocemente dei VFX da una library interna.
