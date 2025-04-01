@@ -1,3 +1,5 @@
+<a href="https://github.com/techmadentertainment/MAD-Wiki/wiki/Home-Page"><img src="https://img.shields.io/badge/Home Page-blue?style=for-the-badge"></a>
+
 <h1 align="center">Food Wizards</h1>
 
 <p align="center">
