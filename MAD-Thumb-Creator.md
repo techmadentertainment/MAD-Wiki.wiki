@@ -1,6 +1,6 @@
 <a href="https://github.com/techmadentertainment/MAD-Wiki/wiki/MAD-Render"><img src="https://img.shields.io/badge/MAD Render-darkgreen?style=for-the-badge"></a>
 
-<h1 align="center">📘 MAD Thumb Tools</h1>
+<h1 align="center">📘 MAD Thumb Creator</h1>
 
 #### 🔹 Introduzione
 MAD Thumbnail Tools è un addon composto da due pannelli principali pensati per la generazione automatica di **thumbnail** e **schede visive** dei personaggi o asset nella pipeline. Include un sistema completo per il rendering in batch da più camere e pose, e una struttura di compositing flessibile.
