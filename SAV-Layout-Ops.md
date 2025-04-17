@@ -1,6 +1,6 @@
 <a href="https://github.com/techmadentertainment/MAD-Wiki/wiki/Home-Page"><img src="https://img.shields.io/badge/Home Page-darkgreen?style=for-the-badge"></a>
 
-<h1 align="center">📘 SAV Layout Ops v. 4.4.8</h1>
+<h1 align="center">📘 SAV Layout Ops</h1>
 
 #### 🔹 Introduzione
 SAV Layout Ops è un addon pensato per organizzare e ottimizzare il flusso di lavoro **layout + mocap + animazione** per il progetto *Sono Ancora Vivo*. I due pannelli principali, `Mocap` e `Animation`, permettono di creare la struttura delle scene, linkare asset, ordinare i camera shot, e gestire automaticamente le directory e le azioni.
