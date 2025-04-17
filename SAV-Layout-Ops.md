@@ -92,5 +92,3 @@ Uguale alla sezione del tab Mocap, ma pensata per fasi avanzate di animazione.
 - Compatibile con Blender 4.3+
 - Richiede struttura file SAV e asset naming standard
 - Ottimizzato per workflow con team distribuiti e struttura server/NAS
-
-🌐 *Documentazione ufficiale:* [MAD Wiki – SAV Layout Ops](https://github.com/techmadentertainment/MAD-Wiki/wiki/Sono-Ancora-Vivo#sav-layout-ops)
