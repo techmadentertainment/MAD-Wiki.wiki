@@ -60,5 +60,3 @@ Utility per gestire le action in modo mirato.
 - Tutti gli strumenti sono **non distruttivi** e pensati per ottimizzare la produzione.
 - L’addon è compatibile con Blender 4.1+ e rispetta le convenzioni di naming della pipeline *Food Wizards*.
 - I moduli sono divisi in pannelli per favorire la chiarezza e l’organizzazione.
-
-🌐 *Documentazione ufficiale:* [Food Wizards Wiki](https://github.com/techmadentertainment/MAD-Wiki/wiki/Food-Wizards#fw-layout-ops)
