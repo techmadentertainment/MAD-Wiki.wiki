@@ -1,6 +1,6 @@
 <a href="https://github.com/techmadentertainment/MAD-Wiki/wiki/MAD-Utilities"><img src="https://img.shields.io/badge/MAD Utilities-darkgreen?style=for-the-badge"></a>
 
-<h1 align="center">MAD Renamer</h1>
+<h1 align="center">📘 MAD Renamer</h1>
 
 #### 🔹 Introduzione
 MAD Renamer è un addon completo per la gestione dei nomi all’interno di un progetto Blender. Supporta il rinominare, cercare/sostituire, aggiunta di prefissi/suffissi, e operazioni avanzate su oggetti, collezioni, vertex group, ossa e file `.py`.
