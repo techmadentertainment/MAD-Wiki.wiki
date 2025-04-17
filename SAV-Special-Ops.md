@@ -69,5 +69,3 @@ Applica uniformemente i settaggi di maschera su tutte le view layer attive (usat
 - Compatibile con Blender 4.1+
 - Utilizzato nei processi automatici per scene “SAV”
 - Include operatori one-click pensati per TD, riggers e layout artist
-
-🌐 *Documentazione ufficiale:* [MAD Wiki – SAV Special Ops](https://github.com/techmadentertainment/MAD-Wiki/wiki/Sono-Ancora-Vivo#sav-special-ops)
