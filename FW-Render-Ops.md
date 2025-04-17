@@ -73,5 +73,3 @@ Gestione degli output di rendering.
 - L’addon è compatibile con Blender 4.3+.
 - Tutte le operazioni sono **non distruttive** e pensate per l’uso in ambienti di produzione condivisi.
 - La struttura modulare facilita l’adattamento alle esigenze specifiche di ciascun team.
-
-🌐 *Documentazione ufficiale:* [Food Wizards Wiki](https://github.com/techmadentertainment/MAD-Wiki/wiki/FoodWizards#fw-render-ops)
