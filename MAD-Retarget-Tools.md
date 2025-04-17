@@ -1,6 +1,6 @@
 <a href="https://github.com/techmadentertainment/MAD-Wiki/wiki/MAD-Mocap"><img src="https://img.shields.io/badge/MAD Mocap-darkgreen?style=for-the-badge"></a>
 
-<h1 align="center">MAD Retarget Tools</h1>
+<h1 align="center">📘 MAD Retarget Tools</h1>
 
 #### 🔹 Introduzione
 MAD Retarget Tools è un addon specializzato per il **retargeting automatico** da rig mocap (Mixamo, Rokoko) a rig personalizzati o Rigify. Fornisce strumenti modulari per retargetare **spalle**, **dita**, e in futuro il **corpo completo**, oltre a importare e pulire FBX con azioni di motion capture.
