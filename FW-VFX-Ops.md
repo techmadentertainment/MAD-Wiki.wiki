@@ -1,5 +1,4 @@
-
-<a href="https://github.com/techmadentertainment/MAD-Wiki/wiki/Home-Page"><img src="https://img.shields.io/badge/Home Page-darkgreen?style=for-the-badge"></a>
+<a href="https://github.com/techmadentertainment/MAD-Wiki/wiki/Food-Wizards"><img src="https://img.shields.io/badge/Food Wizards-darkgreen?style=for-the-badge"></a>
 
 <h1 align="center">📘 FW VFX Ops</h1>
 
